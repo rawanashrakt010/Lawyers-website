@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المحامي الجنائي - خدمات قانونية احترافية</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <h1>⚖️ المحامي الجنائي</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#about">من أنا</a></li>
+                <li><a href="#services">التخصصات</a></li>
+                <li><a href="#results">النتائج</a></li>
+                <li><a href="#blog">المقالات</a></li>
+                <li><a href="#faq">الأسئلة</a></li>
+                <li><a href="#contact" class="cta-btn">تواصل معي</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>محامٍ متخصص في القضايا الجنائية</h2>
+            <p>دفاع قوي وفعال أمام جنايات وجنح - خبرة 15 عاماً في المجال القانوني</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('contact')">احجز استشارة الآن</button>
+                <button class="btn btn-secondary" onclick="scrollToSection('about')">تعرف عليّ أكثر</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="image-placeholder">
+                <i class="fas fa-gavel"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">من أنا؟</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>محامٍ جنائي متخصص وموثوق</h3>
+                    <p>أنا محامٍ متخصص في القضايا الجنائية بخبرة تزيد عن 15 عاماً في المجال القانوني. تركز ممارستي على الدفاع القوي والفعال عن حقوق موكليّ أمام جميع درجات التقاضي.</p>
+                    
+                    <div class="achievements">
+                        <div class="achievement-item">
+                            <h4>15+ سنة خبرة</h4>
+                            <p>في المجال القانوني والدفاع الجنائي</p>
+                        </div>
+                        <div class="achievement-item">
+                            <h4>نسبة نجاح عالية</h4>
+                            <p>معظم القضايا انتهت بالبراءة أو تخفيف الأحكام</p>
+                        </div>
+                        <div class="achievement-item">
+                            <h4>متابعة دورية</h4>
+                            <p>متابعة شاملة لكل مراحل القضية</p>
+                        </div>
+                        <div class="achievement-item">
+                            <h4>سرية تامة</h4>
+                            <p>الحفاظ على سرية المعلومات والبيانات</p>
+                        </div>
+                    </div>
+
+                    <h4 style="margin-top: 30px;">المؤهلات والشهادات:</h4>
+                    <ul class="credentials">
+                        <li>✓ درجة الماجستير في القانون الجنائي</li>
+                        <li>✓ عضو نقابة المحامين</li>
+                        <li>✓ دورات متقدمة في الدفاع الجنائي</li>
+                        <li>✓ متخصص في القضايا الجنائية المعقدة</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder-large">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Me Section -->
+    <section class="why-choose">
+        <div class="container">
+            <h2 class="section-title">لماذا تختارني؟</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>خبرة واسعة</h3>
+                    <p>15 سنة من الخبرة العملية في القضايا الجنائية المختلفة</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>نسبة نجاح عالية</h3>
+                    <p>معظم القضايا انتهت بالبراءة أو تخفيف الأحكام بشكل كبير</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h3>تواجد وتعامل سريع</h3>
+                    <p>متواجد دائماً للرد على استفسارات الموكلين في أي وقت</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3>سرية تامة</h3>
+                    <p>الحفاظ الكامل على سرية جميع معلومات الموكلين</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>تقارير مكتوبة</h3>
+                    <p>تقديم تقارير مفصلة ومكتوبة عن سير القضية</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>متابعة دورية</h3>
+                    <p>متابعة مستمرة وشاملة لجميع مراحل القضية</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">التخصصات القانونية</h2>
+            <p class="section-subtitle">أتخصص في مختلف القضايا الجنائية والدفاع القوي عن حقوق موكليّ</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-pills"></i>
+                    </div>
+                    <h3>قضايا المخدرات</h3>
+                    <p>الدفاع في قضايا المخدرات والمواد المحظورة</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-skull-crossbones"></i>
+                    </div>
+                    <h3>قضايا القتل</h3>
+                    <p>الدفاع في قضايا القتل العمد والخطأ</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mask"></i>
+                    </div>
+                    <h3>قضايا السرقة</h3>
+                    <p>الدفاع في قضايا السرقة بأنواعها</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <h3>قضايا الشروع</h3>
+                    <p>الدفاع في قضايا الشروع في الجرائم</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-fist-raised"></i>
+                    </div>
+                    <h3>قضايا الضرب</h3>
+                    <p>الدفاع في قضايا الضرب والإيذاء</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3>قضايا الشيكات</h3>
+                    <p>الدفاع في قضايا الشيكات بدون رصيد</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user-secret"></i>
+                    </div>
+                    <h3>قضايا النصب</h3>
+                    <p>الدفاع في قضايا النصب والاحتيال</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-landmark"></i>
+                    </div>
+                    <h3>قضايا الأموال العامة</h3>
+                    <p>الدفاع في قضايا الاختلاس والرشوة</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-child"></i>
+                    </div>
+                    <h3>قضايا الأحداث</h3>
+                    <p>الدفاع عن الأحداث في القضايا الجنائية</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-gavel"></i>
+                    </div>
+                    <h3>الطعون الجنائية</h3>
+                    <p>تقديم الطعون والاستئنافات في الأحكام الجنائية</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <h3>الاستشارات القانونية</h3>
+                    <p>تقديم استشارات قانونية متخصصة في المجال الجنائي</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <h3>الدفاع الموثق</h3>
+                    <p>إعداد مذكرات دفاع قوية وموثقة قانونياً</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results" class="results">
+        <div class="container">
+            <h2 class="section-title">النتائج والإنجازات</h2>
+            <p class="section-subtitle">سجل من الإنجازات والنتائج الإيجابية في القضايا المختلفة</p>
+            <div class="results-grid">
+                <div class="result-card">
+                    <div class="result-badge">براءة</div>
+                    <h3>قضية مخدرات</h3>
+                    <p>تم الحصول على حكم براءة كامل في قضية مخدرات - 2023</p>
+                    <span class="result-year">2023</span>
+                </div>
+                <div class="result-card">
+                    <div class="result-badge">تخفيف</div>
+                    <h3>قضية ضرب</h3>
+                    <p>تخفيف حكم من 3 سنوات إلى 6 أشهر مع وقف التنفيذ</p>
+                    <span class="result-year">2023</span>
+                </div>
+                <div class="result-card">
+                    <div class="result-badge">إلغاء</div>
+                    <h3>قضية نصب</h3>
+                    <p>إلغاء أمر ضبط وإحضار في قضية نصب واحتيال</p>
+                    <span class="result-year">2022</span>
+                </div>
+                <div class="result-card">
+                    <div class="result-badge">براءة</div>
+                    <h3>قضية سرقة</h3>
+                    <p>براءة كاملة في قضية سرقة موصوفة - 2022</p>
+                    <span class="result-year">2022</span>
+                </div>
+                <div class="result-card">
+                    <div class="result-badge">تخفيف</div>
+                    <h3>قضية شيكات</h3>
+                    <p>تخفيف الحكم من سنتين إلى عام واحد مع وقف التنفيذ</p>
+                    <span class="result-year">2023</span>
+                </div>
+                <div class="result-card">
+                    <div class="result-badge">براءة</div>
+                    <h3>قضية احتيال</h3>
+                    <p>براءة من تهمة الاحتيال والنصب - 2023</p>
+                    <span class="result-year">2023</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog">
+        <div class="container">
+            <h2 class="section-title">المقالات القانونية</h2>
+            <p class="section-subtitle">مقالات متخصصة تساعدك على فهم القانون الجنائي</p>
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-icon">
+                        <i class="fas fa-gavel"></i>
+                    </div>
+                    <h3>الفرق بين الجنحة والجناية</h3>
+                    <p>شرح مفصل للفرق بين الجنحة والجناية في القانون الجنائي، وتصنيفات الجرائم المختلفة، وعقوباتها.</p>
+                    <a href="#" class="read-more">اقرأ المزيد →</a>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-icon">
+                        <i class="fas fa-handcuffs"></i>
+                    </div>
+                    <h3>حقوق المتهم عند القبض عليه</h3>
+                    <p>شرح شامل لحقوق المتهم عند القبض عليه، وحقه في المحاماة، والاستجواب، والاحتفاظ به.</p>
+                    <a href="#" class="read-more">اقرأ المزيد →</a>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-icon">
+                        <i class="fas fa-question-circle"></i>
+                    </div>
+                    <h3>ماذا يحدث عند القبض الظالم؟</h3>
+                    <p>شرح لحقوقك في حالة القبض الظالم، وكيفية الطعن فيه، والتعويضات المستحقة.</p>
+                    <a href="#" class="read-more">اقرأ المزيد →</a>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>كيف تختار محامي جنائي شاطر؟</h3>
+                    <p>نصائح عملية لاختيار محامي جنائي متخصص وموثوق، والمعايير التي يجب أن تبحث عنها.</p>
+                    <a href="#" class="read-more">اقرأ المزيد →</a>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>المستندات المطلوبة للدفاع</h3>
+                    <p>قائمة شاملة بالمستندات والأوراق المطلوبة لإعداد دفاع قوي في القضايا الجنائية.</p>
+                    <a href="#" class="read-more">اقرأ المزيد →</a>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <h3>الاستئناف والطعن في الأحكام</h3>
+                    <p>شرح لإجراءات الاستئناف والطعن في الأحكام الجنائية، والمواعيد والشروط القانونية.</p>
+                    <a href="#" class="read-more">اقرأ المزيد →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">آراء العملاء</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"شكراً للأستاذ على جهوده العظيمة. أنقذ مستقبل ابني وأخرجه من أزمة كادت تدمر حياته. محترم جداً وصادق في التعامل."</p>
+                    <h4>عميل - قضية جنائية</h4>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"أفضل محامي تعاملت معه. متواجد دائماً للرد على الاستفسارات، واهتمام كبير بالقضية. نتيجة رائعة جداً."</p>
+                    <h4>عميل - قضية ضرب</h4>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"محامٍ متخصص وموثوق جداً. تعامل احترافي وشفاف. حصلنا على براءة كاملة بفضل جهوده. شكراً جزيلاً."</p>
+                    <h4>عميل - قضية مخدرات</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <h2 class="section-title">الأسئلة الشائعة</h2>
+            <div class="faq-items">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h3>تكلفة الاستشارة كام؟</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>تختلف تكلفة الاستشارة حسب طبيعة القضية وتعقيدها. يمكنك التواصل معي مباشرة للحصول على عرض سعري مناسب لحالتك.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h3>هل ممكن تفويض المحامي بدون حضور؟</h3>
+                        <div class="faq-answer">
+                            <p>نعم، يمكن تفويض المحامي بدون حضور من خلال توكيل رسمي. لكن في بعض الحالات قد يكون حضورك ضروري أمام المحكمة.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h3>المستندات المطلوبة للدفاع في قضية جنائية؟</h3>
+                        <div class="faq-answer">
+                            <p>تختلف المستندات حسب نوع القضية، لكن بشكل عام نحتاج: صورة من الحكم، المذكرات، شهادات الشهود، والمستندات الداعمة لدفاعك.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h3>هل في متابعة يومية للقضية؟</h3>
+                        <div class="faq-answer">
+                            <p>نعم، أقدم متابعة دورية شاملة للقضية وأبقيك على اطلاع مستمر بكل التطورات والخطوات التالية.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h3>كم الوقت المتوقع لانتهاء القضية؟</h3>
+                        <div class="faq-answer">
+                            <p>مدة القضية تختلف حسب نوعها وتعقيدها والمحكمة المختصة. قد تستغرق من عدة أشهر إلى سنوات. سأخبرك بالمدة المتوقعة بعد دراسة قضيتك.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h3>هل يمكن الاستئناف بعد الحكم؟</h3>
+                        <div class="faq-answer">
+                            <p>نعم، يمكن الاستئناف في معظم الأحكام الجنائية خلال مدة محددة قانوناً. أساعدك في إعداد استئناف قوي وفعال.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">تواصل معي</h2>
+            <div class="contact-content">
+                <div class="contact-form">
+                    <h3>اطلب استشارة الآن</h3>
+                    <form id="contactForm" onsubmit="handleSubmit(event)">
+                        <div class="form-group">
+                            <input type="text" placeholder="اسمك الكامل" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="رقم الهاتف" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">اختر نوع القضية</option>
+                                <option value="مخدرات">قضايا المخدرات</option>
+                                <option value="قتل">قضايا القتل</option>
+                                <option value="سرقة">قضايا السرقة</option>
+                                <option value="ضرب">قضايا الضرب</option>
+                                <option value="شيكات">قضايا الشيكات</option>
+                                <option value="نصب">قضايا النصب</option>
+                                <option value="أخرى">أخرى</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="اشرح حالتك بإيجاز" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">إرسال الاستشارة</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <h3>معلومات التواصل</h3>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>الهاتف</h4>
+                            <p>01113781859</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-whatsapp"></i>
+                        <div>
+                            <h4>واتساب</h4>
+                            <a href="https://wa.me/201113781859" target="_blank">اضغط للتواصل</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>البريد الإلكتروني</h4>
+                            <p>info@lawyer.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>المكتب</h4>
+                            <p>امحافظة الجيزة - 6أكتوبر - الحي الخامس </p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>مواعيد العمل</h4>
+                            <p>السبت - الخميس: 9 صباحاً - 6 مساءً</p>
+                            <p>الجمعة: مغلق</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/201113781859" class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 المحامي الجنائي. جميع الحقوق محفوظة.</p>
+            <p>تنويه: هذا الموقع يقدم معلومات عامة فقط ولا يشكل استشارة قانونية رسمية.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
